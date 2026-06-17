@@ -101,7 +101,7 @@ public class CoreWordRepository implements WordRepository {
         if (StringUtil.isBlank(chinese)) return result;
         for (Word word : words) {
             for (String meaning : word.getMeanings()) {
-                if (chinese.contains(meaning)) {
+                if (meaning.contains(chinese)) {
                     result.add(word);
                     break;
                 }

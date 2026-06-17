@@ -152,7 +152,7 @@ public class StudyAssistant {
         List<Word> unmastered = new ArrayList<>();
         for (String english : wordbook) {
             Word word = findWord(english);
-            if (word != null && word.getStudyStatus() == 2) {
+            if (word != null && word.getStudyStatus() != 2) {
                 unmastered.add(word);
             }
         }
@@ -250,7 +250,7 @@ public class StudyAssistant {
 
     public List<Word> getWrongBookWords() {
         List<Word> words = new ArrayList<>();
-        for (String english : wordbook) {
+        for (String english : wrongBook) {
             Word word = findWord(english);
             if (word != null) {
                 words.add(word);
@@ -293,7 +293,7 @@ public class StudyAssistant {
         // 背诵完成率
         int totalInWordbook = wordbook.size();
         int mastered = 0;
-        for (String english : wrongBook) {
+        for (String english : wordbook) {
             Word word = findWord(english);
             if (word != null && word.getStudyStatus() == 2) {
                 mastered++;
