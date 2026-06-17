@@ -1,0 +1,15 @@
+src/com/dictionary/repository/WordRepository.java
+src/com/dictionary/repository/CoreWordRepository.java
+src/com/dictionary/repository/CustomWordRepository.java
+src/com/dictionary/test/DictionaryTest.java
+src/com/dictionary/util/StringUtil.java
+src/com/dictionary/util/DateUtil.java
+src/com/dictionary/util/LogUtil.java
+src/com/dictionary/util/FileHandler.java
+src/com/dictionary/entity/Word.java
+src/com/dictionary/service/DictionaryManager.java
+src/com/dictionary/service/StudyAssistant.java
+src/com/dictionary/service/WordLibraryManager.java
+src/com/dictionary/main/MainApp.java
+src/com/dictionary/exception/DictionaryException.java
+src/com/dictionary/exception/GlobalExceptionHandler.java
