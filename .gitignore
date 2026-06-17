@@ -1,0 +1,45 @@
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.kiro/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build output
+out/
+build/
+target/
+bin/
+zbq24/backend/classes/
+
+# Runtime data files (root level - local run)
+data/logs/
+data/stats/
+
+# Runtime data files (backend)
+zbq24/backend/data/custom_words.csv
+zbq24/backend/data/backup/
+zbq24/backend/data/logs/
+zbq24/backend/data/wordbook/
+zbq24/backend/data/export/
+zbq24/backend/data/stats/
+zbq24/backend/data/*.meta
+
+# Docker
+*.tmp
+docker-compose.override.yml

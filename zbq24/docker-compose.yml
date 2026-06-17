@@ -1,0 +1,12 @@
+services:
+  dictionary:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: smart-dictionary
+    stdin_open: true
+    tty: true
+    environment:
+      - LANG=C.UTF-8
+      - LC_ALL=C.UTF-8
+    restart: "no"
