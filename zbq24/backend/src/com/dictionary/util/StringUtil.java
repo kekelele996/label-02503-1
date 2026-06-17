@@ -74,7 +74,7 @@ public class StringUtil {
                 fields.add(current.toString().trim());
                 current = new StringBuilder();
             } else {
-                current.append(Character.toLowerCase(c));
+                current.append(c);
             }
         }
         fields.add(current.toString().trim());

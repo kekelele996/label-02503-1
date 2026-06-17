@@ -126,7 +126,7 @@ public class DictionaryManager {
      * 添加词条 —— 用户手动新增的词条自动写入"用户自定义词库"
      */
     public void addWord(Word word) throws DictionaryException {
-        WordRepository customRepo = libraries.get(activeLibraryName);
+        WordRepository customRepo = libraries.get(CUSTOM_LIBRARY_NAME);
         if (customRepo != null) {
             customRepo.addWord(word);
             FileHandler.saveMetadata(customRepo);

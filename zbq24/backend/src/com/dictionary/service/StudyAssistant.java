@@ -152,7 +152,7 @@ public class StudyAssistant {
         List<Word> unmastered = new ArrayList<>();
         for (String english : wordbook) {
             Word word = findWord(english);
-            if (word != null && word.getStudyStatus() == 2) {
+            if (word != null && word.getStudyStatus() != 2) {
                 unmastered.add(word);
             }
         }
